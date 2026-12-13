@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="800" height="300" viewBox="0 0 800 300">
+
+<rect width="800" height="300" rx="18" fill="#242423"/>
+<rect x="4" y="4" width="792" height="292" rx="15"
+fill="none" stroke="#8ac926" stroke-width="3"/>
+
+<!-- Heading -->
+<text x="400" y="52" text-anchor="middle"
+font-family="Arial" font-size="27" font-weight="bold"
+fill="#8ac926">✦ CHRISTMAS QUOTE ✦</text>
+
+
+
+<!-- Quote -->
+<text x="400" y="112" text-anchor="middle"
+font-family="Georgia" font-size="23" font-style="italic"
+fill="#ffca3a">Today in the town of David a Savior</text>
+
+<text x="400" y="150" text-anchor="middle"
+font-family="Georgia" font-size="23" font-style="italic"
+fill="#ffca3a">has been born to you; he is the</text>
+
+<text x="400" y="188" text-anchor="middle"
+font-family="Georgia" font-size="23" font-style="italic"
+fill="#ffca3a">Messiah, the Lord.</text>
+
+<!-- Divider -->
+<path d="M260 218 H370 M430 218 H540"
+stroke="#8ac926" stroke-width="2"/>
+
+<text x="400" y="225" text-anchor="middle"
+font-size="22" fill="#ffca3a">✦</text>
+
+<!-- Footer -->
+<text x="400" y="265" text-anchor="middle"
+font-family="Arial" font-size="18" font-weight="bold"
+fill="#8ac926">Luke 2:11 (NIV)</text>
+
+</svg>
